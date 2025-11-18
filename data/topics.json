@@ -1,0 +1,1468 @@
+[
+  {
+    "id": "workvisa-ai-matching",
+    "companyName": "워크비자",
+    "companyId": "workvisa",
+    "companyMission": "외국인 근로자의 구직 정보 불평등과 비자 복잡성을 AI로 해결합니다",
+    "companyImageUrl": "https://images.unsplash.com/photo-1521737604893-d14cc237f11d?w=800&h=600&fit=crop",
+    "sdgs": [
+      "sdg-8",
+      "sdg-10"
+    ],
+    "aiCategory": "matching-algorithm",
+    "aiCategoryName": "매칭/추천 알고리즘",
+    "title": "외국인 구인구직 AI 매칭 시스템 고도화",
+    "tagline": "이력서-채용공고 데이터 기반 정교한 매칭 알고리즘 및 비자 상담 자동화",
+    "background": "외국인의 구인구직을 위해 반드시 취업비자가 필요합니다. 현재 플랫폼 내에는 외국인 이력서 데이터와 기업 채용 데이터를 대규모로 보유하고 있으며, 이를 활용해 더욱 정교한 매칭 프로세스를 구축하고자 합니다.",
+    "currentStatus": "기존 매칭 시스템이 있으나, AI 기반 고도화가 필요합니다. 특히 비자 유형, 기업 요건 등을 빠르게 분석하여 정확한 판단을 제공하는 시스템이 필요합니다.",
+    "expectedOutcome": "외국인 고용 분야에서 취업매칭과 비자발급 부분에서 정확도 높은 AI 매칭 시스템 구축. 비자 상담(변호사·행정사) 분야를 AI 기반으로 자동화하여 전문가들의 업무 생산성 향상",
+    "difficulty": "advanced",
+    "teamSize": "3-4명",
+    "requiredSkills": [
+      "python",
+      "machine-learning",
+      "data-analysis",
+      "api-development"
+    ],
+    "duration": "3-4개월",
+    "supportItems": [
+      {
+        "id": "1",
+        "description": "이력서 및 채용 데이터 제공"
+      },
+      {
+        "id": "2",
+        "description": "API 접근 권한"
+      },
+      {
+        "id": "3",
+        "description": "비자 전문가 자문"
+      },
+      {
+        "id": "4",
+        "description": "Claude API 크레딧 지원"
+      }
+    ],
+    "provider": {
+      "organization": "워크비자",
+      "contact": "고경우 대표"
+    },
+    "imageUrl": "https://images.unsplash.com/photo-1521737604893-d14cc237f11d?w=800&h=600&fit=crop",
+    "registeredAt": "2025-11-14",
+    "interestedCount": 12,
+    "isVerified": true,
+    "deadline": "2026-02-28"
+  },
+  {
+    "id": "textway-rag-personalization",
+    "companyName": "텍스트웨이",
+    "companyId": "textway",
+    "companyMission": "모든 사용자가 개인화된 정보 접근성을 가질 수 있도록 AI 기술을 발전시킵니다",
+    "companyImageUrl": "https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=800&h=600&fit=crop",
+    "sdgs": [
+      "sdg-4",
+      "sdg-9"
+    ],
+    "aiCategory": "rag-search",
+    "aiCategoryName": "RAG/검색 고도화",
+    "title": "개인화된 RAG 기술 협업 프로젝트",
+    "tagline": "텍스트웨이 개인화 태그 매칭 기법과 Anthropic RAG 기술 결합",
+    "background": "Claude 역시 RAG를 사용하고 있고, 아주 우수한 품질임을 알고 있습니다. 개인화된 답변을 만들기 위해 텍스트웨이 만의 개인화된 태그 매칭 기법과 앤트로픽의 RAG 기술에 대해 협업하고 싶습니다.",
+    "currentStatus": "자체 개인화 태그 시스템을 보유하고 있으나, RAG 성능 고도화가 필요합니다.",
+    "expectedOutcome": "개인화 품질 향상, RAG 정확도 개선, 사용자 만족도 증가",
+    "difficulty": "advanced",
+    "teamSize": "2-3명",
+    "requiredSkills": [
+      "python",
+      "rag",
+      "nlp",
+      "prompt-engineering"
+    ],
+    "duration": "2-3개월",
+    "supportItems": [
+      {
+        "id": "1",
+        "description": "개인화 태그 데이터 제공"
+      },
+      {
+        "id": "2",
+        "description": "Claude API 크레딧"
+      },
+      {
+        "id": "3",
+        "description": "기술 멘토링"
+      }
+    ],
+    "provider": {
+      "organization": "텍스트웨이",
+      "contact": "유승민 대표"
+    },
+    "imageUrl": "https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=800&h=600&fit=crop",
+    "registeredAt": "2025-11-14",
+    "interestedCount": 18,
+    "isVerified": true,
+    "deadline": "2026-02-15"
+  },
+  {
+    "id": "zikida-legal-doc-analysis",
+    "companyName": "지키다",
+    "companyId": "zikida",
+    "companyMission": "법률 정보 접근성 격차를 AI로 해소하고, 모두가 공정한 법률 서비스를 받을 수 있도록 합니다",
+    "companyImageUrl": "https://images.unsplash.com/photo-1589829545856-d10d557cf95f?w=800&h=600&fit=crop",
+    "sdgs": [
+      "sdg-16"
+    ],
+    "aiCategory": "document-processing",
+    "aiCategoryName": "문서 처리/분석",
+    "title": "Legal Document Analysis 인사이트 연구",
+    "tagline": "법률 문서 분석 AI 시스템 구축을 위한 인사이트 및 성공사례 연구",
+    "background": "Legal Document Analysis 관련 insight나 성공사례가 있으면 조언을 듣고 싶습니다. 저희는 법률 문서를 대규모로 처리하며, AI를 활용한 분석 시스템을 고도화하고자 합니다.",
+    "currentStatus": "기본적인 문서 처리 시스템은 있으나, AI 기반 심화 분석 기능이 필요합니다.",
+    "expectedOutcome": "법률 문서 자동 분석, 핵심 정보 추출, 리스크 식별 자동화",
+    "difficulty": "advanced",
+    "teamSize": "2-3명",
+    "requiredSkills": [
+      "nlp",
+      "python",
+      "document-processing",
+      "rag"
+    ],
+    "duration": "3개월",
+    "supportItems": [
+      {
+        "id": "1",
+        "description": "샘플 법률 문서 제공"
+      },
+      {
+        "id": "2",
+        "description": "법률 전문가 자문"
+      },
+      {
+        "id": "3",
+        "description": "Claude API 크레딧"
+      }
+    ],
+    "provider": {
+      "organization": "지키다",
+      "contact": "김진환 대표"
+    },
+    "imageUrl": "https://images.unsplash.com/photo-1589829545856-d10d557cf95f?w=800&h=600&fit=crop",
+    "registeredAt": "2025-11-14",
+    "interestedCount": 15,
+    "isVerified": true
+  },
+  {
+    "id": "slunchfactory-food-automation",
+    "companyName": "슬런치팩토리",
+    "companyId": "slunchfactory",
+    "companyMission": "지속가능한 식품 시스템을 통해 환경과 건강을 함께 지키는 미래를 만듭니다",
+    "companyImageUrl": "https://images.unsplash.com/photo-1512621776951-a57141f2eefd?w=800&h=600&fit=crop",
+    "sdgs": [
+      "sdg-2",
+      "sdg-12"
+    ],
+    "aiCategory": "agent-automation",
+    "aiCategoryName": "에이전트/자동화",
+    "title": "생성형 AI 기반 HACCP 식품개발 자동화",
+    "tagline": "비건/친환경 식품 분야 데이터 분석 및 공정 자동화 모델링",
+    "background": "슬런치팩토리는 생성형 AI 기반의 소규모 HACCP 식품개발·운영 자동화에 깊은 관심을 가지고 있습니다. Claude와의 협업을 통해 보다 고도화된 데이터 분석, 제품 추천 알고리즘 개선, 공정 자동화 모델링 등에서 시너지를 기대하고 있습니다.",
+    "currentStatus": "기본적인 식품 개발 프로세스가 있으나, AI 기반 자동화가 필요합니다. 특히 비건·친환경 식품 분야의 다양한 소비 패턴을 더 정교하게 이해하기 위해 AI 모델 기반의 인사이트 지원이 필요합니다.",
+    "expectedOutcome": "식품 개발 시간 단축, 소비자 패턴 분석 정확도 향상, 공정 자동화를 통한 효율성 증대",
+    "difficulty": "intermediate",
+    "teamSize": "3명",
+    "requiredSkills": [
+      "python",
+      "data-analysis",
+      "machine-learning",
+      "api-development"
+    ],
+    "duration": "3-4개월",
+    "supportItems": [
+      {
+        "id": "1",
+        "description": "식품 개발 데이터 제공"
+      },
+      {
+        "id": "2",
+        "description": "HACCP 전문가 멘토링"
+      },
+      {
+        "id": "3",
+        "description": "Claude API 크레딧"
+      }
+    ],
+    "provider": {
+      "organization": "슬런치팩토리",
+      "contact": "이현아 대표"
+    },
+    "imageUrl": "https://images.unsplash.com/photo-1512621776951-a57141f2eefd?w=800&h=600&fit=crop",
+    "registeredAt": "2025-11-17",
+    "interestedCount": 9,
+    "isVerified": true,
+    "deadline": "2026-03-31"
+  },
+  {
+    "id": "ainb-drug-discovery",
+    "companyName": "AinB",
+    "companyId": "ainb",
+    "companyMission": "AI Agent 기술로 신약 발굴 과정을 혁신하여 치료제 개발 속도를 높입니다",
+    "companyImageUrl": "https://images.unsplash.com/photo-1532187863486-abf9dbad1b69?w=800&h=600&fit=crop",
+    "sdgs": [
+      "sdg-3",
+      "sdg-9"
+    ],
+    "aiCategory": "research-development",
+    "aiCategoryName": "R&D/신기술 연구",
+    "title": "AI 기반 신약 발굴 Agent 개발 프로젝트",
+    "tagline": "Claude와 AlphaEvolve, Coscientist 같은 Agent로 신약 발굴 협업",
+    "background": "Claude와 AlphaEvolve, Coscientist와 같은 Agent나 신약 발굴에 사용할 수 있는 방향으로 협업하고 싶습니다.",
+    "currentStatus": "신약 발굴 연구를 진행 중이며, AI Agent를 활용한 자동화 및 효율화가 필요합니다.",
+    "expectedOutcome": "신약 후보 물질 발견 시간 단축, AI Agent 기반 연구 자동화, 연구 생산성 향상",
+    "difficulty": "advanced",
+    "teamSize": "3-4명",
+    "requiredSkills": [
+      "python",
+      "machine-learning",
+      "research-development",
+      "api-development"
+    ],
+    "duration": "4-5개월",
+    "supportItems": [
+      {
+        "id": "1",
+        "description": "연구 데이터 제공"
+      },
+      {
+        "id": "2",
+        "description": "생명과학 전문가 자문"
+      },
+      {
+        "id": "3",
+        "description": "Claude API 크레딧"
+      },
+      {
+        "id": "4",
+        "description": "공동 연구 환경 제공"
+      }
+    ],
+    "provider": {
+      "organization": "AinB",
+      "contact": "박은영 대표"
+    },
+    "imageUrl": "https://images.unsplash.com/photo-1576086213369-97a306d36557?w=800&h=600&fit=crop",
+    "registeredAt": "2025-11-18",
+    "interestedCount": 21,
+    "isVerified": true
+  },
+  {
+    "id": "mindfulconnect-agent-consulting",
+    "companyName": "마인드풀커넥트",
+    "companyId": "mindfulconnect",
+    "sdgs": [
+      "sdg-3",
+      "sdg-4"
+    ],
+    "aiCategory": "education-training",
+    "aiCategoryName": "AI 교육/컨설팅",
+    "title": "에이전트 구축 컨설팅 및 교육 프로그램",
+    "tagline": "AI 에이전트 구축을 위한 실무 컨설팅 및 교육",
+    "background": "에이전트 구축 컨설팅/교육을 통해 실무자들이 AI Agent를 효과적으로 활용할 수 있도록 지원하고자 합니다.",
+    "currentStatus": "에이전트 구축 교육 프로그램 개발 단계입니다.",
+    "expectedOutcome": "실무자 AI 역량 강화, 에이전트 활용도 증가, 생산성 향상",
+    "difficulty": "beginner",
+    "teamSize": "2-3명",
+    "requiredSkills": [
+      "prompt-engineering",
+      "python",
+      "api-development"
+    ],
+    "duration": "2개월",
+    "supportItems": [
+      {
+        "id": "1",
+        "description": "교육 자료 제공"
+      },
+      {
+        "id": "2",
+        "description": "Claude API 크레딧"
+      }
+    ],
+    "provider": {
+      "organization": "마인드풀커넥트",
+      "contact": "루 대표"
+    },
+    "imageUrl": "https://images.unsplash.com/photo-1516321318423-f06f85e504b3?w=800&h=600&fit=crop",
+    "registeredAt": "2025-11-13",
+    "interestedCount": 7,
+    "isVerified": true,
+    "companyImageUrl": "https://images.unsplash.com/photo-1516321318423-f06f85e504b3?w=800&h=600&fit=crop",
+    "companyMission": "AI 교육을 통해 더 많은 사람들이 AI 기술을 활용할 수 있도록 지원합니다"
+  },
+  {
+    "id": "angelswing-ax-cases",
+    "companyName": "엔젤스윙",
+    "companyId": "angelswing",
+    "sdgs": [
+      "sdg-9",
+      "sdg-11"
+    ],
+    "aiCategory": "customer-experience",
+    "aiCategoryName": "고객 경험 개선",
+    "title": "AX(Agent Experience) 관련 사례 연구",
+    "tagline": "AI를 활용한 고객 경험 개선 사례 및 인사이트",
+    "background": "AX관련 사례들을 듣고 싶습니다. 드론 데이터 분석 플랫폼을 운영하며 고객 경험을 AI로 개선하고자 합니다.",
+    "currentStatus": "고객 경험 개선을 위한 AI 활용 방안을 모색 중입니다.",
+    "expectedOutcome": "고객 만족도 향상, AI 기반 고객 지원 시스템 구축",
+    "difficulty": "intermediate",
+    "teamSize": "2명",
+    "requiredSkills": [
+      "nlp",
+      "prompt-engineering",
+      "data-analysis"
+    ],
+    "duration": "2개월",
+    "supportItems": [
+      {
+        "id": "1",
+        "description": "고객 데이터 제공"
+      },
+      {
+        "id": "2",
+        "description": "Claude API 크레딧"
+      }
+    ],
+    "provider": {
+      "organization": "엔젤스윙",
+      "contact": "박원녕 대표"
+    },
+    "imageUrl": "https://images.unsplash.com/photo-1559827260-dc66d52bef19?w=800&h=600&fit=crop",
+    "registeredAt": "2025-11-13",
+    "interestedCount": 11,
+    "isVerified": true,
+    "companyImageUrl": "https://images.unsplash.com/photo-1559827260-dc66d52bef19?w=800&h=600&fit=crop",
+    "companyMission": "AI 기반 고객 경험 개선으로 사용자 만족도를 높입니다"
+  },
+  {
+    "id": "cnrikorea-ai-training",
+    "companyName": "탄소중립연구원",
+    "companyId": "cnrikorea",
+    "sdgs": [
+      "sdg-13",
+      "sdg-4"
+    ],
+    "aiCategory": "education-training",
+    "aiCategoryName": "AI 교육/컨설팅",
+    "title": "실무 현장 AI 도구 활용 교육 및 가이드",
+    "tagline": "AI 할루시네이션 대응 및 실무 산출물 생성 교육",
+    "background": "현재 실무 현장에서 AI 도구를 활용할 때, AI의 한계와 할루시네이션 리스크에 대한 이해 부족, 텍스트 외 산출물 활용 능력 부족 등의 어려움이 있습니다.",
+    "currentStatus": "AI 도구 활용 교육 프로그램이 필요하며, 특히 엑셀, PDF, 이미지 등 실무에서 즉시 사용 가능한 형태의 산출물 생성 방법을 숙지하지 못하고 있습니다.",
+    "expectedOutcome": "실무 생산성 향상, AI 신뢰성 판단 능력 강화, 산출물 품질 개선",
+    "difficulty": "beginner",
+    "teamSize": "2명",
+    "requiredSkills": [
+      "prompt-engineering",
+      "data-analysis"
+    ],
+    "duration": "1-2개월",
+    "supportItems": [
+      {
+        "id": "1",
+        "description": "교육 자료 및 가이드 제공"
+      },
+      {
+        "id": "2",
+        "description": "Claude API 크레딧"
+      }
+    ],
+    "provider": {
+      "organization": "탄소중립연구원",
+      "contact": "이민 대표"
+    },
+    "imageUrl": "https://images.unsplash.com/photo-1497633762265-9d179a990aa6?w=800&h=600&fit=crop",
+    "registeredAt": "2025-11-14",
+    "interestedCount": 6,
+    "isVerified": true,
+    "companyImageUrl": "https://images.unsplash.com/photo-1497633762265-9d179a990aa6?w=800&h=600&fit=crop",
+    "companyMission": "AI 교육을 통해 더 많은 사람들이 AI 기술을 활용할 수 있도록 지원합니다"
+  },
+  {
+    "id": "uniquegood-claude-services",
+    "companyName": "유니크굿컴퍼니",
+    "companyId": "uniquegood",
+    "sdgs": [
+      "sdg-9",
+      "sdg-12"
+    ],
+    "aiCategory": "agent-automation",
+    "aiCategoryName": "에이전트/자동화",
+    "title": "Claude 기반 다양한 서비스 개발 프로젝트",
+    "tagline": "Claude를 활용한 여러 서비스 개발 및 확장",
+    "background": "Claude를 사용한 여러 서비스들을 더 적극적으로 개발하고 싶습니다. 다양한 분야에서 Claude를 활용한 자동화 및 서비스 개발을 진행하고자 합니다.",
+    "currentStatus": "서비스 아이디어 기획 단계이며, Claude API 활용 방안을 모색 중입니다.",
+    "expectedOutcome": "신규 서비스 출시, 업무 자동화, 사용자 경험 개선",
+    "difficulty": "intermediate",
+    "teamSize": "3명",
+    "requiredSkills": [
+      "python",
+      "api-development",
+      "frontend",
+      "backend"
+    ],
+    "duration": "3개월",
+    "supportItems": [
+      {
+        "id": "1",
+        "description": "Claude API 크레딧"
+      },
+      {
+        "id": "2",
+        "description": "기술 멘토링"
+      }
+    ],
+    "provider": {
+      "organization": "유니크굿컴퍼니",
+      "contact": "송인혁 대표"
+    },
+    "imageUrl": "https://images.unsplash.com/photo-1460925895917-afdab827c52f?w=800&h=600&fit=crop",
+    "registeredAt": "2025-11-14",
+    "interestedCount": 8,
+    "isVerified": true,
+    "companyImageUrl": "https://images.unsplash.com/photo-1460925895917-afdab827c52f?w=800&h=600&fit=crop",
+    "companyMission": "AI 자동화로 업무 효율성을 높이고 생산성을 향상시킵니다"
+  },
+  {
+    "id": "60hz-claude-code-usage",
+    "companyName": "식스티헤르츠",
+    "companyId": "60hz",
+    "sdgs": [
+      "sdg-7",
+      "sdg-13"
+    ],
+    "aiCategory": "agent-automation",
+    "aiCategoryName": "에이전트/자동화",
+    "title": "Claude Code 활용 다양화 프로젝트",
+    "tagline": "사내 Claude Code 활용도 증대 및 다양한 방식의 활용",
+    "background": "사내에서 클로드 코드를 많이 사용하고 있기 때문에, 여러 기회로 크레딧을 많이 지원해주셔서 다양한 방식으로 활용할 수 있도록 도와주시면 좋겠습니다.",
+    "currentStatus": "Claude Code를 활발히 사용 중이며, 추가 활용 방안을 모색하고 있습니다.",
+    "expectedOutcome": "개발 생산성 향상, 코드 품질 개선, 팀 협업 효율성 증대",
+    "difficulty": "beginner",
+    "teamSize": "2-3명",
+    "requiredSkills": [
+      "python",
+      "frontend",
+      "backend"
+    ],
+    "duration": "2개월",
+    "supportItems": [
+      {
+        "id": "1",
+        "description": "Claude API 크레딧"
+      }
+    ],
+    "provider": {
+      "organization": "식스티헤르츠",
+      "contact": "김종규 대표"
+    },
+    "imageUrl": "https://images.unsplash.com/photo-1504868584819-f8e8b4b6d7e3?w=800&h=600&fit=crop",
+    "registeredAt": "2025-11-14",
+    "interestedCount": 5,
+    "isVerified": true,
+    "companyImageUrl": "https://images.unsplash.com/photo-1504868584819-f8e8b4b6d7e3?w=800&h=600&fit=crop",
+    "companyMission": "AI 자동화로 업무 효율성을 높이고 생산성을 향상시킵니다"
+  },
+  {
+    "id": "constacts-adhd-agent",
+    "companyName": "컨스택츠코리아",
+    "companyId": "constacts",
+    "sdgs": [
+      "sdg-3"
+    ],
+    "aiCategory": "agent-automation",
+    "aiCategoryName": "에이전트/자동화",
+    "title": "성인 ADHD를 위한 AI Agent 'Arota' 고도화",
+    "tagline": "Claude API 기반 성인 ADHD 지원 에이전트 운영 및 개선",
+    "background": "저희는 이미 Claude API를 이용해서, 성인ADHD를 위한 AI Agent인 Arota를 운영하고 있습니다. 앞으로 Claude 차원에서 다양한 스콜라십 프로그램이 마련되면 더욱 좋을 것 같습니다.",
+    "currentStatus": "Arota 서비스를 운영 중이며, 고도화 및 확장이 필요합니다.",
+    "expectedOutcome": "ADHD 사용자 지원 품질 향상, 서비스 확장, 사용자 만족도 증가",
+    "difficulty": "intermediate",
+    "teamSize": "2-3명",
+    "requiredSkills": [
+      "python",
+      "nlp",
+      "prompt-engineering",
+      "api-development"
+    ],
+    "duration": "3개월",
+    "supportItems": [
+      {
+        "id": "1",
+        "description": "Claude API 크레딧"
+      },
+      {
+        "id": "2",
+        "description": "의료 전문가 자문"
+      }
+    ],
+    "provider": {
+      "organization": "컨스택츠코리아",
+      "contact": "서기슬 대표"
+    },
+    "imageUrl": "https://images.unsplash.com/photo-1576091160399-112ba8d25d1d?w=800&h=600&fit=crop",
+    "registeredAt": "2025-11-14",
+    "interestedCount": 14,
+    "isVerified": true,
+    "companyImageUrl": "https://images.unsplash.com/photo-1576091160399-112ba8d25d1d?w=800&h=600&fit=crop",
+    "companyMission": "AI 자동화로 업무 효율성을 높이고 생산성을 향상시킵니다"
+  },
+  {
+    "id": "revation-service-integration",
+    "companyName": "리베이션",
+    "companyId": "revation",
+    "sdgs": [
+      "sdg-9",
+      "sdg-12"
+    ],
+    "aiCategory": "agent-automation",
+    "aiCategoryName": "에이전트/자동화",
+    "title": "리베이션 서비스에 Claude 모델 탑재 기회",
+    "tagline": "리베이션의 서비스·데이터에 Claude 모델 통합",
+    "background": "향후 리베이션의 서비스·데이터에 Claude 모델을 탑재할 수 있는 기회가 마련되었으면 좋겠습니다.",
+    "currentStatus": "서비스 고도화를 위한 AI 모델 통합을 계획 중입니다.",
+    "expectedOutcome": "서비스 품질 향상, AI 기반 기능 추가, 사용자 경험 개선",
+    "difficulty": "intermediate",
+    "teamSize": "3명",
+    "requiredSkills": [
+      "python",
+      "api-development",
+      "backend",
+      "frontend"
+    ],
+    "duration": "3개월",
+    "supportItems": [
+      {
+        "id": "1",
+        "description": "Claude API 크레딧"
+      },
+      {
+        "id": "2",
+        "description": "기술 지원"
+      }
+    ],
+    "provider": {
+      "organization": "리베이션",
+      "contact": "이민성 대표"
+    },
+    "imageUrl": "https://images.unsplash.com/photo-1551434678-e076c223a692?w=800&h=600&fit=crop",
+    "registeredAt": "2025-11-14",
+    "interestedCount": 10,
+    "isVerified": true,
+    "companyImageUrl": "https://images.unsplash.com/photo-1551434678-e076c223a692?w=800&h=600&fit=crop",
+    "companyMission": "AI 자동화로 업무 효율성을 높이고 생산성을 향상시킵니다"
+  },
+  {
+    "id": "airorder-service-improvement",
+    "companyName": "에어오더",
+    "companyId": "airorder",
+    "sdgs": [
+      "sdg-9",
+      "sdg-12"
+    ],
+    "aiCategory": "customer-experience",
+    "aiCategoryName": "고객 경험 개선",
+    "title": "AI 기반 서비스 개발 향상 프로젝트",
+    "tagline": "Claude 지원을 통한 서비스 개발 품질 개선",
+    "background": "지원해주시는 것으로도 서비스 개발 향상에 큰 도움이 될 것 같습니다. AI를 활용하여 서비스 품질을 개선하고자 합니다.",
+    "currentStatus": "서비스 개발 및 개선 작업을 진행 중입니다.",
+    "expectedOutcome": "서비스 품질 향상, 개발 속도 증가, 사용자 만족도 개선",
+    "difficulty": "beginner",
+    "teamSize": "2명",
+    "requiredSkills": [
+      "python",
+      "api-development",
+      "frontend"
+    ],
+    "duration": "2개월",
+    "supportItems": [
+      {
+        "id": "1",
+        "description": "Claude API 크레딧"
+      }
+    ],
+    "provider": {
+      "organization": "에어오더",
+      "contact": "김영진 대표"
+    },
+    "imageUrl": "https://images.unsplash.com/photo-1556740749-887f6717d7e4?w=800&h=600&fit=crop",
+    "registeredAt": "2025-11-13",
+    "interestedCount": 4,
+    "isVerified": true,
+    "companyImageUrl": "https://images.unsplash.com/photo-1556740749-887f6717d7e4?w=800&h=600&fit=crop",
+    "companyMission": "AI 기반 고객 경험 개선으로 사용자 만족도를 높입니다"
+  },
+  {
+    "id": "saesol-usecase-sharing",
+    "companyName": "새솔테크",
+    "companyId": "saesol",
+    "sdgs": [
+      "sdg-7",
+      "sdg-13"
+    ],
+    "aiCategory": "education-training",
+    "aiCategoryName": "AI 교육/컨설팅",
+    "title": "Claude 활용 가이드 및 Use Case 공유",
+    "tagline": "실무 활용 가이드와 다양한 사용 사례 연구",
+    "background": "활용가이드 혹은 Usecase를 공유해주시면 좋겠습니다. 다양한 산업 분야에서의 Claude 활용 사례를 학습하고자 합니다.",
+    "currentStatus": "Claude 활용 방안을 모색 중입니다.",
+    "expectedOutcome": "AI 활용 역량 강화, 업무 효율성 증대",
+    "difficulty": "beginner",
+    "teamSize": "2명",
+    "requiredSkills": [
+      "prompt-engineering"
+    ],
+    "duration": "1개월",
+    "supportItems": [
+      {
+        "id": "1",
+        "description": "활용 가이드 제공"
+      },
+      {
+        "id": "2",
+        "description": "Claude API 크레딧"
+      }
+    ],
+    "provider": {
+      "organization": "새솔테크",
+      "contact": "한준혁 대표"
+    },
+    "imageUrl": "https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?w=800&h=600&fit=crop",
+    "registeredAt": "2025-11-14",
+    "interestedCount": 3,
+    "isVerified": true,
+    "companyImageUrl": "https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?w=800&h=600&fit=crop",
+    "companyMission": "AI 교육을 통해 더 많은 사람들이 AI 기술을 활용할 수 있도록 지원합니다"
+  },
+  {
+    "id": "myorange-ai-integration",
+    "companyName": "마이오렌지",
+    "companyId": "myorange",
+    "sdgs": [
+      "sdg-3",
+      "sdg-9"
+    ],
+    "aiCategory": "agent-automation",
+    "aiCategoryName": "에이전트/자동화",
+    "title": "AI 기반 서비스 자동화 및 개선",
+    "tagline": "마이오렌지 플랫폼에 AI 자동화 기능 추가",
+    "background": "마이오렌지 플랫폼의 사용자 경험 개선 및 자동화를 위해 AI 기술을 도입하고자 합니다.",
+    "currentStatus": "AI 통합을 위한 초기 기획 단계입니다.",
+    "expectedOutcome": "사용자 경험 개선, 업무 자동화, 서비스 품질 향상",
+    "difficulty": "intermediate",
+    "teamSize": "2-3명",
+    "requiredSkills": [
+      "python",
+      "api-development",
+      "nlp"
+    ],
+    "duration": "2-3개월",
+    "supportItems": [
+      {
+        "id": "1",
+        "description": "Claude API 크레딧"
+      },
+      {
+        "id": "2",
+        "description": "기술 멘토링"
+      }
+    ],
+    "provider": {
+      "organization": "마이오렌지",
+      "contact": "조성도 대표"
+    },
+    "imageUrl": "https://images.unsplash.com/photo-1557804506-669a67965ba0?w=800&h=600&fit=crop",
+    "registeredAt": "2025-11-13",
+    "interestedCount": 7,
+    "isVerified": true,
+    "companyImageUrl": "https://images.unsplash.com/photo-1557804506-669a67965ba0?w=800&h=600&fit=crop",
+    "companyMission": "AI 자동화로 업무 효율성을 높이고 생산성을 향상시킵니다"
+  },
+  {
+    "id": "schneitech-tech-innovation",
+    "companyName": "슈니테크",
+    "companyId": "schneitech",
+    "sdgs": [
+      "sdg-9",
+      "sdg-12"
+    ],
+    "aiCategory": "research-development",
+    "aiCategoryName": "R&D/신기술 연구",
+    "title": "AI 기술 혁신 및 연구개발",
+    "tagline": "신기술 연구 및 AI 기반 혁신 프로젝트",
+    "background": "슈니테크의 기술 혁신을 위해 AI 기술을 활용한 R&D를 진행하고자 합니다.",
+    "currentStatus": "연구개발 프로젝트 기획 단계입니다.",
+    "expectedOutcome": "신기술 개발, 혁신 가속화, 경쟁력 강화",
+    "difficulty": "advanced",
+    "teamSize": "3-4명",
+    "requiredSkills": [
+      "python",
+      "machine-learning",
+      "research-development"
+    ],
+    "duration": "4개월",
+    "supportItems": [
+      {
+        "id": "1",
+        "description": "Claude API 크레딧"
+      },
+      {
+        "id": "2",
+        "description": "연구 환경 제공"
+      }
+    ],
+    "provider": {
+      "organization": "슈니테크",
+      "contact": "정승호 대표"
+    },
+    "imageUrl": "https://images.unsplash.com/photo-1581091226825-a6a2a5aee158?w=800&h=600&fit=crop",
+    "registeredAt": "2025-11-13",
+    "interestedCount": 13,
+    "isVerified": true,
+    "companyImageUrl": "https://images.unsplash.com/photo-1581091226825-a6a2a5aee158?w=800&h=600&fit=crop",
+    "companyMission": "첨단 기술 연구로 미래 혁신을 이끌어갑니다"
+  },
+  {
+    "id": "missiondriven-impact-analysis",
+    "companyName": "미션드리븐",
+    "companyId": "missiondriven",
+    "sdgs": [
+      "sdg-9",
+      "sdg-17"
+    ],
+    "aiCategory": "data-analysis",
+    "aiCategoryName": "데이터 분석/인사이트",
+    "title": "임팩트 데이터 분석 및 인사이트 도출",
+    "tagline": "AI 기반 임팩트 측정 및 분석 시스템",
+    "background": "사회적 임팩트를 측정하고 분석하기 위해 AI 기술을 활용하고자 합니다.",
+    "currentStatus": "임팩트 측정 방법론 개발 중입니다.",
+    "expectedOutcome": "임팩트 측정 정확도 향상, 데이터 기반 의사결정 지원",
+    "difficulty": "intermediate",
+    "teamSize": "2-3명",
+    "requiredSkills": [
+      "python",
+      "data-analysis",
+      "machine-learning"
+    ],
+    "duration": "3개월",
+    "supportItems": [
+      {
+        "id": "1",
+        "description": "Claude API 크레딧"
+      },
+      {
+        "id": "2",
+        "description": "임팩트 데이터 제공"
+      }
+    ],
+    "provider": {
+      "organization": "미션드리븐",
+      "contact": "김진수 대표"
+    },
+    "imageUrl": "https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=800&h=600&fit=crop",
+    "registeredAt": "2025-11-13",
+    "interestedCount": 16,
+    "isVerified": true,
+    "companyImageUrl": "https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=800&h=600&fit=crop",
+    "companyMission": "데이터 분석을 통해 인사이트를 발견하고 의사결정을 지원합니다"
+  },
+  {
+    "id": "vuilder-construction-ai",
+    "companyName": "빌드코퍼레이션",
+    "companyId": "vuilder",
+    "sdgs": [
+      "sdg-9",
+      "sdg-11"
+    ],
+    "aiCategory": "data-analysis",
+    "aiCategoryName": "데이터 분석/인사이트",
+    "title": "건설 데이터 AI 분석 및 최적화",
+    "tagline": "건설 프로젝트 데이터 기반 AI 인사이트",
+    "background": "건설 현장 데이터를 AI로 분석하여 프로젝트 최적화 및 효율성 증대를 목표로 합니다.",
+    "currentStatus": "데이터 수집 및 분석 시스템 구축 중입니다.",
+    "expectedOutcome": "프로젝트 효율성 증대, 비용 절감, 안전성 향상",
+    "difficulty": "intermediate",
+    "teamSize": "3명",
+    "requiredSkills": [
+      "python",
+      "data-analysis",
+      "machine-learning"
+    ],
+    "duration": "3개월",
+    "supportItems": [
+      {
+        "id": "1",
+        "description": "건설 데이터 제공"
+      },
+      {
+        "id": "2",
+        "description": "Claude API 크레딧"
+      }
+    ],
+    "provider": {
+      "organization": "빌드코퍼레이션",
+      "contact": "이준호 대표"
+    },
+    "imageUrl": "https://images.unsplash.com/photo-1541888946425-d81bb19240f5?w=800&h=600&fit=crop",
+    "registeredAt": "2025-11-13",
+    "interestedCount": 9,
+    "isVerified": true,
+    "companyImageUrl": "https://images.unsplash.com/photo-1541888946425-d81bb19240f5?w=800&h=600&fit=crop",
+    "companyMission": "데이터 분석을 통해 인사이트를 발견하고 의사결정을 지원합니다"
+  },
+  {
+    "id": "aply-hr-automation",
+    "companyName": "어플라이",
+    "companyId": "aply",
+    "sdgs": [
+      "sdg-8",
+      "sdg-10"
+    ],
+    "aiCategory": "matching-algorithm",
+    "aiCategoryName": "매칭/추천 알고리즘",
+    "title": "AI 기반 HR 매칭 시스템",
+    "tagline": "구직자-기업 매칭 알고리즘 고도화",
+    "background": "구직자와 기업 간의 매칭을 AI로 고도화하여 채용 효율성을 높이고자 합니다.",
+    "currentStatus": "매칭 알고리즘 개선 작업 중입니다.",
+    "expectedOutcome": "매칭 정확도 향상, 채용 성공률 증가",
+    "difficulty": "advanced",
+    "teamSize": "3명",
+    "requiredSkills": [
+      "python",
+      "machine-learning",
+      "data-analysis",
+      "api-development"
+    ],
+    "duration": "3-4개월",
+    "supportItems": [
+      {
+        "id": "1",
+        "description": "HR 데이터 제공"
+      },
+      {
+        "id": "2",
+        "description": "Claude API 크레딧"
+      }
+    ],
+    "provider": {
+      "organization": "어플라이",
+      "contact": "이건우 대표"
+    },
+    "imageUrl": "https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?w=800&h=600&fit=crop",
+    "registeredAt": "2025-11-13",
+    "interestedCount": 11,
+    "isVerified": true,
+    "companyImageUrl": "https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?w=800&h=600&fit=crop",
+    "companyMission": "AI 매칭 기술로 최적의 연결을 만들어냅니다"
+  },
+  {
+    "id": "needs-customer-insights",
+    "companyName": "니즈",
+    "companyId": "needs",
+    "sdgs": [
+      "sdg-9",
+      "sdg-12"
+    ],
+    "aiCategory": "data-analysis",
+    "aiCategoryName": "데이터 분석/인사이트",
+    "title": "고객 니즈 분석 AI 시스템",
+    "tagline": "고객 데이터 기반 니즈 분석 및 인사이트 도출",
+    "background": "고객 데이터를 AI로 분석하여 숨겨진 니즈를 발견하고 제품/서비스를 개선하고자 합니다.",
+    "currentStatus": "고객 데이터 수집 및 분석 시스템을 구축 중입니다.",
+    "expectedOutcome": "고객 이해도 향상, 제품/서비스 개선, 고객 만족도 증가",
+    "difficulty": "intermediate",
+    "teamSize": "2-3명",
+    "requiredSkills": [
+      "python",
+      "data-analysis",
+      "nlp",
+      "machine-learning"
+    ],
+    "duration": "3개월",
+    "supportItems": [
+      {
+        "id": "1",
+        "description": "고객 데이터 제공"
+      },
+      {
+        "id": "2",
+        "description": "Claude API 크레딧"
+      }
+    ],
+    "provider": {
+      "organization": "니즈",
+      "contact": "박상호 대표"
+    },
+    "imageUrl": "https://images.unsplash.com/photo-1460925895917-afdab827c52f?w=800&h=600&fit=crop",
+    "registeredAt": "2025-11-13",
+    "interestedCount": 8,
+    "isVerified": true,
+    "companyImageUrl": "https://images.unsplash.com/photo-1460925895917-afdab827c52f?w=800&h=600&fit=crop",
+    "companyMission": "데이터 분석을 통해 인사이트를 발견하고 의사결정을 지원합니다"
+  },
+  {
+    "id": "onclev-platform-ai",
+    "companyName": "온클레브",
+    "companyId": "onclev",
+    "sdgs": [
+      "sdg-4",
+      "sdg-9"
+    ],
+    "aiCategory": "agent-automation",
+    "aiCategoryName": "에이전트/자동화",
+    "title": "교육 플랫폼 AI 자동화",
+    "tagline": "온라인 교육 플랫폼의 AI 기반 자동화 및 개인화",
+    "background": "교육 플랫폼에 AI를 접목하여 학습자 맞춤형 콘텐츠 추천 및 학습 지원을 자동화하고자 합니다.",
+    "currentStatus": "AI 통합을 위한 시스템 설계 중입니다.",
+    "expectedOutcome": "학습 효과 증대, 개인화된 학습 경험 제공, 운영 효율성 향상",
+    "difficulty": "intermediate",
+    "teamSize": "3명",
+    "requiredSkills": [
+      "python",
+      "machine-learning",
+      "api-development",
+      "nlp"
+    ],
+    "duration": "3-4개월",
+    "supportItems": [
+      {
+        "id": "1",
+        "description": "학습 데이터 제공"
+      },
+      {
+        "id": "2",
+        "description": "Claude API 크레딧"
+      },
+      {
+        "id": "3",
+        "description": "교육 전문가 자문"
+      }
+    ],
+    "provider": {
+      "organization": "온클레브",
+      "contact": "이재원 대표"
+    },
+    "imageUrl": "https://images.unsplash.com/photo-1501504905252-473c47e087f8?w=800&h=600&fit=crop",
+    "registeredAt": "2025-11-13",
+    "interestedCount": 12,
+    "isVerified": true,
+    "companyImageUrl": "https://images.unsplash.com/photo-1501504905252-473c47e087f8?w=800&h=600&fit=crop",
+    "companyMission": "AI 자동화로 업무 효율성을 높이고 생산성을 향상시킵니다"
+  },
+  {
+    "id": "recl-recycling-optimization",
+    "companyName": "리클",
+    "companyId": "recl",
+    "sdgs": [
+      "sdg-12",
+      "sdg-13"
+    ],
+    "aiCategory": "data-analysis",
+    "aiCategoryName": "데이터 분석/인사이트",
+    "title": "재활용 데이터 분석 및 최적화",
+    "tagline": "AI 기반 재활용 프로세스 최적화 및 효율성 증대",
+    "background": "재활용 데이터를 AI로 분석하여 수거 경로 최적화 및 재활용률 증대를 목표로 합니다.",
+    "currentStatus": "데이터 수집 및 분석 모델 개발 중입니다.",
+    "expectedOutcome": "재활용률 증가, 운영 비용 절감, 환경 임팩트 증대",
+    "difficulty": "intermediate",
+    "teamSize": "2-3명",
+    "requiredSkills": [
+      "python",
+      "data-analysis",
+      "machine-learning"
+    ],
+    "duration": "3개월",
+    "supportItems": [
+      {
+        "id": "1",
+        "description": "재활용 데이터 제공"
+      },
+      {
+        "id": "2",
+        "description": "Claude API 크레딧"
+      }
+    ],
+    "provider": {
+      "organization": "리클",
+      "contact": "양수빈 대표"
+    },
+    "imageUrl": "https://images.unsplash.com/photo-1532996122724-e3c354a0b15b?w=800&h=600&fit=crop",
+    "registeredAt": "2025-11-13",
+    "interestedCount": 10,
+    "isVerified": true,
+    "companyImageUrl": "https://images.unsplash.com/photo-1532996122724-e3c354a0b15b?w=800&h=600&fit=crop",
+    "companyMission": "데이터 분석을 통해 인사이트를 발견하고 의사결정을 지원합니다"
+  },
+  {
+    "id": "earlypay-fintech-ai",
+    "companyName": "얼리페이",
+    "companyId": "earlypay",
+    "sdgs": [
+      "sdg-8",
+      "sdg-10"
+    ],
+    "aiCategory": "data-analysis",
+    "aiCategoryName": "데이터 분석/인사이트",
+    "title": "핀테크 데이터 분석 및 리스크 관리",
+    "tagline": "AI 기반 신용 분석 및 리스크 예측",
+    "background": "핀테크 서비스의 신용 분석과 리스크 관리를 AI로 고도화하고자 합니다.",
+    "currentStatus": "AI 모델 개발 및 테스트 중입니다.",
+    "expectedOutcome": "신용 평가 정확도 향상, 리스크 감소, 서비스 확대",
+    "difficulty": "advanced",
+    "teamSize": "3-4명",
+    "requiredSkills": [
+      "python",
+      "machine-learning",
+      "data-analysis"
+    ],
+    "duration": "4개월",
+    "supportItems": [
+      {
+        "id": "1",
+        "description": "금융 데이터 제공"
+      },
+      {
+        "id": "2",
+        "description": "Claude API 크레딧"
+      },
+      {
+        "id": "3",
+        "description": "금융 전문가 자문"
+      }
+    ],
+    "provider": {
+      "organization": "얼리페이",
+      "contact": "장환성 대표"
+    },
+    "imageUrl": "https://images.unsplash.com/photo-1559526324-4b87b5e36e44?w=800&h=600&fit=crop",
+    "registeredAt": "2025-11-13",
+    "interestedCount": 17,
+    "isVerified": true,
+    "companyImageUrl": "https://images.unsplash.com/photo-1559526324-4b87b5e36e44?w=800&h=600&fit=crop",
+    "companyMission": "데이터 분석을 통해 인사이트를 발견하고 의사결정을 지원합니다"
+  },
+  {
+    "id": "laniakia-space-data",
+    "companyName": "라니아키아",
+    "companyId": "laniakia",
+    "sdgs": [
+      "sdg-9",
+      "sdg-13"
+    ],
+    "aiCategory": "research-development",
+    "aiCategoryName": "R&D/신기술 연구",
+    "title": "우주 데이터 분석 AI 연구",
+    "tagline": "인공위성 데이터 기반 AI 분석 시스템",
+    "background": "우주 및 위성 데이터를 AI로 분석하여 환경 모니터링 및 예측 모델을 개발하고자 합니다.",
+    "currentStatus": "연구 개발 초기 단계이며, AI 모델 설계 중입니다.",
+    "expectedOutcome": "환경 모니터링 정확도 향상, 예측 모델 개발, 신규 서비스 출시",
+    "difficulty": "advanced",
+    "teamSize": "3-4명",
+    "requiredSkills": [
+      "python",
+      "machine-learning",
+      "data-analysis",
+      "computer-vision"
+    ],
+    "duration": "4-5개월",
+    "supportItems": [
+      {
+        "id": "1",
+        "description": "위성 데이터 제공"
+      },
+      {
+        "id": "2",
+        "description": "Claude API 크레딧"
+      },
+      {
+        "id": "3",
+        "description": "연구 환경 지원"
+      }
+    ],
+    "provider": {
+      "organization": "라니아키아",
+      "contact": "김진형 대표"
+    },
+    "imageUrl": "https://images.unsplash.com/photo-1446776811953-b23d57bd21aa?w=800&h=600&fit=crop",
+    "registeredAt": "2025-11-13",
+    "interestedCount": 19,
+    "isVerified": true,
+    "companyImageUrl": "https://images.unsplash.com/photo-1446776811953-b23d57bd21aa?w=800&h=600&fit=crop",
+    "companyMission": "첨단 기술 연구로 미래 혁신을 이끌어갑니다"
+  },
+  {
+    "id": "greenribbon-mental-health-ai",
+    "companyName": "그린리본",
+    "companyId": "greenribbon",
+    "sdgs": [
+      "sdg-3"
+    ],
+    "aiCategory": "agent-automation",
+    "aiCategoryName": "에이전트/자동화",
+    "title": "정신건강 지원 AI 챗봇 개발",
+    "tagline": "AI 기반 정신건강 상담 및 지원 서비스",
+    "background": "정신건강 지원이 필요한 사용자들에게 AI 챗봇을 통한 초기 상담 및 지원을 제공하고자 합니다.",
+    "currentStatus": "챗봇 프로토타입 개발 단계입니다.",
+    "expectedOutcome": "정신건강 접근성 향상, 사용자 지원 품질 개선, 상담 효율성 증대",
+    "difficulty": "intermediate",
+    "teamSize": "2-3명",
+    "requiredSkills": [
+      "python",
+      "nlp",
+      "prompt-engineering",
+      "api-development"
+    ],
+    "duration": "3개월",
+    "supportItems": [
+      {
+        "id": "1",
+        "description": "Claude API 크레딧"
+      },
+      {
+        "id": "2",
+        "description": "정신건강 전문가 자문"
+      }
+    ],
+    "provider": {
+      "organization": "그린리본",
+      "contact": "천명호 대표"
+    },
+    "imageUrl": "https://images.unsplash.com/photo-1573497019940-1c28c88b4f3e?w=800&h=600&fit=crop",
+    "registeredAt": "2025-11-13",
+    "interestedCount": 13,
+    "isVerified": true,
+    "companyImageUrl": "https://images.unsplash.com/photo-1573497019940-1c28c88b4f3e?w=800&h=600&fit=crop",
+    "companyMission": "AI 자동화로 업무 효율성을 높이고 생산성을 향상시킵니다"
+  },
+  {
+    "id": "truevalue-esg-analysis",
+    "companyName": "트루밸류",
+    "companyId": "truevalue",
+    "sdgs": [
+      "sdg-12",
+      "sdg-17"
+    ],
+    "aiCategory": "data-analysis",
+    "aiCategoryName": "데이터 분석/인사이트",
+    "title": "ESG 데이터 분석 및 평가 시스템",
+    "tagline": "AI 기반 ESG 평가 및 인사이트 도출",
+    "background": "기업의 ESG 데이터를 AI로 분석하여 객관적인 평가 및 개선 방안을 도출하고자 합니다.",
+    "currentStatus": "ESG 평가 모델 개발 중입니다.",
+    "expectedOutcome": "ESG 평가 정확도 향상, 데이터 기반 개선 방안 제시, 투명성 증대",
+    "difficulty": "advanced",
+    "teamSize": "3명",
+    "requiredSkills": [
+      "python",
+      "data-analysis",
+      "machine-learning"
+    ],
+    "duration": "3-4개월",
+    "supportItems": [
+      {
+        "id": "1",
+        "description": "ESG 데이터 제공"
+      },
+      {
+        "id": "2",
+        "description": "Claude API 크레딧"
+      },
+      {
+        "id": "3",
+        "description": "ESG 전문가 자문"
+      }
+    ],
+    "provider": {
+      "organization": "트루밸류",
+      "contact": "정주영 대표"
+    },
+    "imageUrl": "https://images.unsplash.com/photo-1542744173-8e7e53415bb0?w=800&h=600&fit=crop",
+    "registeredAt": "2025-11-14",
+    "interestedCount": 14,
+    "isVerified": true,
+    "companyImageUrl": "https://images.unsplash.com/photo-1542744173-8e7e53415bb0?w=800&h=600&fit=crop",
+    "companyMission": "데이터 분석을 통해 인사이트를 발견하고 의사결정을 지원합니다"
+  },
+  {
+    "id": "mushn-sustainable-food",
+    "companyName": "머쉬앤",
+    "companyId": "mushn",
+    "sdgs": [
+      "sdg-2",
+      "sdg-12"
+    ],
+    "aiCategory": "research-development",
+    "aiCategoryName": "R&D/신기술 연구",
+    "title": "지속가능 식품 연구 AI 지원",
+    "tagline": "AI 기반 지속가능 식품 개발 및 연구",
+    "background": "지속가능한 식품 개발을 위해 AI를 활용한 연구 및 제품 개발을 진행하고자 합니다.",
+    "currentStatus": "연구 개발 초기 단계입니다.",
+    "expectedOutcome": "신제품 개발 가속화, 지속가능성 향상, 시장 경쟁력 강화",
+    "difficulty": "intermediate",
+    "teamSize": "2-3명",
+    "requiredSkills": [
+      "python",
+      "data-analysis",
+      "machine-learning"
+    ],
+    "duration": "3개월",
+    "supportItems": [
+      {
+        "id": "1",
+        "description": "연구 데이터 제공"
+      },
+      {
+        "id": "2",
+        "description": "Claude API 크레딧"
+      }
+    ],
+    "provider": {
+      "organization": "머쉬앤",
+      "contact": "정지현 대표"
+    },
+    "imageUrl": "https://images.unsplash.com/photo-1490818387583-1baba5e638af?w=800&h=600&fit=crop",
+    "registeredAt": "2025-11-14",
+    "interestedCount": 6,
+    "isVerified": true,
+    "companyImageUrl": "https://images.unsplash.com/photo-1490818387583-1baba5e638af?w=800&h=600&fit=crop",
+    "companyMission": "첨단 기술 연구로 미래 혁신을 이끌어갑니다"
+  },
+  {
+    "id": "futureconnect-smart-logistics",
+    "companyName": "퓨처커넥트",
+    "companyId": "futureconnect",
+    "sdgs": [
+      "sdg-9",
+      "sdg-11"
+    ],
+    "aiCategory": "data-analysis",
+    "aiCategoryName": "데이터 분석/인사이트",
+    "title": "스마트 물류 AI 최적화",
+    "tagline": "AI 기반 물류 경로 최적화 및 효율성 증대",
+    "background": "물류 데이터를 AI로 분석하여 배송 경로 최적화 및 운영 효율성을 높이고자 합니다.",
+    "currentStatus": "AI 모델 개발 및 테스트 중입니다.",
+    "expectedOutcome": "배송 시간 단축, 운영 비용 절감, 고객 만족도 향상",
+    "difficulty": "advanced",
+    "teamSize": "3-4명",
+    "requiredSkills": [
+      "python",
+      "machine-learning",
+      "data-analysis"
+    ],
+    "duration": "4개월",
+    "supportItems": [
+      {
+        "id": "1",
+        "description": "물류 데이터 제공"
+      },
+      {
+        "id": "2",
+        "description": "Claude API 크레딧"
+      }
+    ],
+    "provider": {
+      "organization": "퓨처커넥트",
+      "contact": "강길모 대표"
+    },
+    "imageUrl": "https://images.unsplash.com/photo-1566576721346-d4a3b4eaeb55?w=800&h=600&fit=crop",
+    "registeredAt": "2025-11-14",
+    "interestedCount": 11,
+    "isVerified": true,
+    "companyImageUrl": "https://images.unsplash.com/photo-1566576721346-d4a3b4eaeb55?w=800&h=600&fit=crop",
+    "companyMission": "데이터 분석을 통해 인사이트를 발견하고 의사결정을 지원합니다"
+  },
+  {
+    "id": "codeofnature-biotech-ai",
+    "companyName": "코드오브네이처",
+    "companyId": "codeofnature",
+    "sdgs": [
+      "sdg-3",
+      "sdg-9"
+    ],
+    "aiCategory": "research-development",
+    "aiCategoryName": "R&D/신기술 연구",
+    "title": "바이오테크 AI 연구 프로젝트",
+    "tagline": "AI 기반 생명과학 연구 및 신약 개발 지원",
+    "background": "생명과학 분야에서 AI를 활용한 연구 및 신약 개발을 가속화하고자 합니다.",
+    "currentStatus": "연구 프로젝트 기획 및 초기 개발 단계입니다.",
+    "expectedOutcome": "연구 효율성 증대, 신약 개발 가속화, 과학적 발견 증가",
+    "difficulty": "advanced",
+    "teamSize": "3-4명",
+    "requiredSkills": [
+      "python",
+      "machine-learning",
+      "research-development",
+      "data-analysis"
+    ],
+    "duration": "4-5개월",
+    "supportItems": [
+      {
+        "id": "1",
+        "description": "연구 데이터 제공"
+      },
+      {
+        "id": "2",
+        "description": "Claude API 크레딧"
+      },
+      {
+        "id": "3",
+        "description": "생명과학 전문가 자문"
+      }
+    ],
+    "provider": {
+      "organization": "코드오브네이처",
+      "contact": "박재홍 대표"
+    },
+    "imageUrl": "https://images.unsplash.com/photo-1532187863486-abf9dbad1b69?w=800&h=600&fit=crop",
+    "registeredAt": "2025-11-14",
+    "interestedCount": 16,
+    "isVerified": true,
+    "companyImageUrl": "https://images.unsplash.com/photo-1532187863486-abf9dbad1b69?w=800&h=600&fit=crop",
+    "companyMission": "첨단 기술 연구로 미래 혁신을 이끌어갑니다"
+  },
+  {
+    "id": "mapsea-ocean-data",
+    "companyName": "Mapsea",
+    "companyId": "mapsea",
+    "sdgs": [
+      "sdg-14",
+      "sdg-13"
+    ],
+    "aiCategory": "data-analysis",
+    "aiCategoryName": "데이터 분석/인사이트",
+    "title": "해양 데이터 AI 분석 시스템",
+    "tagline": "AI 기반 해양 환경 모니터링 및 예측",
+    "background": "해양 데이터를 AI로 분석하여 환경 변화를 모니터링하고 예측 모델을 개발하고자 합니다.",
+    "currentStatus": "데이터 수집 및 분석 시스템 구축 중입니다.",
+    "expectedOutcome": "해양 환경 모니터링 정확도 향상, 예측 능력 개선, 환경 보호 기여",
+    "difficulty": "advanced",
+    "teamSize": "3명",
+    "requiredSkills": [
+      "python",
+      "data-analysis",
+      "machine-learning",
+      "computer-vision"
+    ],
+    "duration": "4개월",
+    "supportItems": [
+      {
+        "id": "1",
+        "description": "해양 데이터 제공"
+      },
+      {
+        "id": "2",
+        "description": "Claude API 크레딧"
+      }
+    ],
+    "provider": {
+      "organization": "Mapsea",
+      "contact": "김지수 대표"
+    },
+    "imageUrl": "https://images.unsplash.com/photo-1559827260-dc66d52bef19?w=800&h=600&fit=crop",
+    "registeredAt": "2025-11-14",
+    "interestedCount": 12,
+    "isVerified": true,
+    "companyImageUrl": "https://images.unsplash.com/photo-1559827260-dc66d52bef19?w=800&h=600&fit=crop",
+    "companyMission": "데이터 분석을 통해 인사이트를 발견하고 의사결정을 지원합니다"
+  },
+  {
+    "id": "oysterable-accessibility-ai",
+    "companyName": "오이스터에이블",
+    "companyId": "oysterable",
+    "sdgs": [
+      "sdg-10",
+      "sdg-11"
+    ],
+    "aiCategory": "customer-experience",
+    "aiCategoryName": "고객 경험 개선",
+    "title": "접근성 향상 AI 서비스",
+    "tagline": "AI 기반 장애인 접근성 개선 솔루션",
+    "background": "장애인의 디지털 접근성을 향상시키기 위해 AI 기술을 활용하고자 합니다.",
+    "currentStatus": "접근성 개선 솔루션 개발 중입니다.",
+    "expectedOutcome": "디지털 접근성 향상, 사용자 경험 개선, 포용성 증대",
+    "difficulty": "intermediate",
+    "teamSize": "2-3명",
+    "requiredSkills": [
+      "python",
+      "nlp",
+      "computer-vision",
+      "api-development"
+    ],
+    "duration": "3개월",
+    "supportItems": [
+      {
+        "id": "1",
+        "description": "Claude API 크레딧"
+      },
+      {
+        "id": "2",
+        "description": "접근성 전문가 자문"
+      }
+    ],
+    "provider": {
+      "organization": "오이스터에이블",
+      "contact": "배태관 대표"
+    },
+    "imageUrl": "https://images.unsplash.com/photo-1573164713714-d95e436ab8d6?w=800&h=600&fit=crop",
+    "registeredAt": "2025-11-14",
+    "interestedCount": 15,
+    "isVerified": true,
+    "companyImageUrl": "https://images.unsplash.com/photo-1573164713714-d95e436ab8d6?w=800&h=600&fit=crop",
+    "companyMission": "AI 기반 고객 경험 개선으로 사용자 만족도를 높입니다"
+  },
+  {
+    "id": "cosmoslab-space-tech",
+    "companyName": "코스모스랩",
+    "companyId": "cosmoslab",
+    "sdgs": [
+      "sdg-9",
+      "sdg-17"
+    ],
+    "aiCategory": "research-development",
+    "aiCategoryName": "R&D/신기술 연구",
+    "title": "우주 기술 AI 연구 프로젝트",
+    "tagline": "AI 기반 우주 기술 연구 및 개발",
+    "background": "우주 기술 분야에서 AI를 활용한 혁신적인 연구 및 개발을 진행하고자 합니다.",
+    "currentStatus": "연구 프로젝트 초기 기획 단계입니다.",
+    "expectedOutcome": "우주 기술 혁신, 연구 효율성 증대, 신기술 개발",
+    "difficulty": "advanced",
+    "teamSize": "3-4명",
+    "requiredSkills": [
+      "python",
+      "machine-learning",
+      "research-development",
+      "data-analysis"
+    ],
+    "duration": "5개월",
+    "supportItems": [
+      {
+        "id": "1",
+        "description": "연구 데이터 제공"
+      },
+      {
+        "id": "2",
+        "description": "Claude API 크레딧"
+      },
+      {
+        "id": "3",
+        "description": "연구 환경 지원"
+      }
+    ],
+    "provider": {
+      "organization": "코스모스랩",
+      "contact": "이주혁 대표"
+    },
+    "imageUrl": "https://images.unsplash.com/photo-1451187580459-43490279c0fa?w=800&h=600&fit=crop",
+    "registeredAt": "2025-11-14",
+    "interestedCount": 18,
+    "isVerified": true,
+    "companyImageUrl": "https://images.unsplash.com/photo-1451187580459-43490279c0fa?w=800&h=600&fit=crop",
+    "companyMission": "첨단 기술 연구로 미래 혁신을 이끌어갑니다"
+  }
+]
