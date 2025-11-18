@@ -201,19 +201,28 @@ export default async function TopicDetailPage({
           <h2 className="text-2xl font-bold text-gray-900 mb-6">프로젝트 상세</h2>
 
           <div className="space-y-6">
-            <div>
-              <h3 className="text-lg font-semibold text-gray-900 mb-3">문제 배경</h3>
-              <p className="text-gray-700 leading-relaxed">{topic.background}</p>
+            <div className="flex items-start gap-3">
+              <span className="text-2xl flex-shrink-0">📋</span>
+              <div>
+                <h3 className="text-lg font-semibold text-gray-900 mb-2">배경</h3>
+                <p className="text-gray-700 leading-relaxed">{topic.background}</p>
+              </div>
             </div>
 
-            <div>
-              <h3 className="text-lg font-semibold text-gray-900 mb-3">현재 상황</h3>
-              <p className="text-gray-700 leading-relaxed">{topic.currentStatus}</p>
+            <div className="flex items-start gap-3">
+              <span className="text-2xl flex-shrink-0">📊</span>
+              <div>
+                <h3 className="text-lg font-semibold text-gray-900 mb-2">현황</h3>
+                <p className="text-gray-700 leading-relaxed">{topic.currentStatus}</p>
+              </div>
             </div>
 
-            <div>
-              <h3 className="text-lg font-semibold text-gray-900 mb-3">기대 효과</h3>
-              <p className="text-gray-700 leading-relaxed">{topic.expectedOutcome}</p>
+            <div className="flex items-start gap-3">
+              <span className="text-2xl flex-shrink-0">🎯</span>
+              <div>
+                <h3 className="text-lg font-semibold text-gray-900 mb-2">목표</h3>
+                <p className="text-gray-700 leading-relaxed">{topic.expectedOutcome}</p>
+              </div>
             </div>
           </div>
         </div>

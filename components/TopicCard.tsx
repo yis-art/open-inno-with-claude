@@ -3,7 +3,7 @@ import { Users } from 'lucide-react';
 import { Topic } from '@/lib/types';
 import {
   sdgColors,
-  sdgShortNames,
+  sdgNames,
   sdgIcons,
   circledNumbers,
   aiCategoryNames,
@@ -26,7 +26,7 @@ export default function TopicCard({ topic }: TopicCardProps) {
 
         {/* ===== 상단 영역: 이미지 썸네일 ===== */}
         {topic.companyImageUrl && (
-          <div className="relative h-32 overflow-hidden flex-shrink-0">
+          <div className="relative h-48 overflow-hidden flex-shrink-0">
             <img
               src={topic.companyImageUrl}
               alt={topic.companyName}
@@ -53,6 +53,10 @@ export default function TopicCard({ topic }: TopicCardProps) {
             <p className="text-sm text-gray-700 leading-relaxed flex items-start gap-2">
               <span className="flex-shrink-0">📋</span>
               <span><span className="font-semibold">배경:</span> {topic.background.length > 40 ? topic.background.substring(0, 40) + '...' : topic.background}</span>
+            </p>
+            <p className="text-sm text-gray-700 leading-relaxed flex items-start gap-2">
+              <span className="flex-shrink-0">📊</span>
+              <span><span className="font-semibold">현황:</span> {topic.currentStatus.length > 40 ? topic.currentStatus.substring(0, 40) + '...' : topic.currentStatus}</span>
             </p>
             <p className="text-sm text-gray-700 leading-relaxed flex items-start gap-2">
               <span className="flex-shrink-0">🎯</span>
@@ -137,7 +141,7 @@ export default function TopicCard({ topic }: TopicCardProps) {
               <span
                 className={`px-2.5 py-1 rounded-md text-white text-xs font-semibold ${sdgColors[primarySDG]}`}
               >
-                SDG-{primarySDG.split('-')[1]}: {sdgIcons[primarySDG]} {sdgShortNames[primarySDG]}
+                SDG-{primarySDG.split('-')[1]}: {sdgIcons[primarySDG]} {sdgNames[primarySDG]}
               </span>
             </div>
           )}
